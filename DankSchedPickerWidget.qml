@@ -7,6 +7,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -193,7 +194,7 @@ PluginComponent {
                 id: contentRow
                 spacing: 2
 
-                DankIcon {
+                DIcon {
                     id: pillIcon
                     name: "bolt"
                     size: Theme.iconSize - 4
@@ -254,7 +255,7 @@ PluginComponent {
                 spacing: 1
                 anchors.centerIn: parent
 
-                DankIcon {
+                DIcon {
                     name: "bolt"
                     size: Theme.iconSize - 6
                     color: root.isRunning ? Theme.primary : Theme.surfaceVariantText
@@ -309,7 +310,7 @@ PluginComponent {
                         anchors.centerIn: parent
                         spacing: Theme.spacingS
 
-                        DankIcon {
+                        DIcon {
                             name: "refresh"
                             size: 28
                             color: Theme.primary
@@ -445,7 +446,7 @@ PluginComponent {
                                     visible: root.schedList.length === 0
                                     topPadding: Theme.spacingM
 
-                                    DankIcon {
+                                    DIcon {
                                         name: root.isRunning ? "inbox" : "power_off"
                                         size: 24
                                         color: Theme.surfaceVariantText
@@ -546,7 +547,7 @@ PluginComponent {
                                             spacing: Theme.spacingXS
                                             visible: root.currentSched === modelData
 
-                                            DankIcon {
+                                            DIcon {
                                                 name: "check_circle"
                                                 size: 16
                                                 color: Theme.onPrimary
@@ -625,7 +626,7 @@ PluginComponent {
                         anchors.horizontalCenter: parent.horizontalCenter
                         visible: root.isRunning
 
-                        DankButton {
+                        DButton {
                             text: root.isLoading ? "Switching\u2026" : "Stop"
                             iconName: "stop"
                             backgroundColor: Theme.error
@@ -637,7 +638,7 @@ PluginComponent {
                             }
                         }
 
-                        DankButton {
+                        DButton {
                             text: "Refresh"
                             iconName: "refresh"
                             enabled: !root.isLoading
