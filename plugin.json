@@ -3,6 +3,7 @@
     "name": "Scheduler Picker",
     "description": "Switch CPU schedulers (sched-ext) and power profiles from the bar",
     "version": "2.0.0",
+    "requires_dms": ">=2.0.0",
     "license": "MIT",
     "author": "sk",
     "icon": "speed",
